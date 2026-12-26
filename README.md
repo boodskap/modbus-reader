@@ -63,12 +63,14 @@ About **₹4,700** for one reader, before delivery and without the DC supply. Pr
 | Fuse MF-MSMF020/60 (0.2 A, 60 V, resettable), SS110, SS14, SMBJ40A and SM712 diodes, AO3401A MOSFET | 120 (est.) |
 | Capacitors: 22 µF 100 V, 100 nF 100 V, 2 × 10 µF, 2 × 100 nF. Resistors: 10 kΩ, 100 kΩ, 2.2 kΩ (¼ W), 120 Ω (¼ W) | 60 (est.) |
 | Screw terminals: 3 poles of 3.5 mm, 2 poles of 5.08 mm. A 2-pin header with a jumper, perfboard | 60 (est.) |
-| LiPo cell 103450, 3.7 V 1800 mAh, with protection board ([Probots](https://probots.co.in/3-7v-1800mah-lipo-battery-103450-open-ended.html)) | 339 |
+| LiPo cell 103450, 3.7 V 1800 mAh, with protection board, at most 50.5 mm long over everything ([Probots](https://probots.co.in/3-7v-1800mah-lipo-battery-103450-open-ended.html)) | 339 |
 | TP4056 charger board, USB-C, with protection: B+, B−, OUT+ and OUT− pads ([Robocraze](https://robocraze.com/products/tp4056-battery-charger-c-type-module-with-protection-1)). Or our own [board with a temperature sensor](https://github.com/boodskap/lora-receiver/tree/main/hardware/battery-pack-pcb), which nobody has made or tested yet | 18 |
 | Magnetic spring contact pair, 2-pin ([Probots](https://probots.co.in/2p-magnetic-spring-loaded-pogo-pin-male-female-connector-socket-2-54-mm-pitch-dip.html)) | 149 |
 | Screws: 4 pan head M2.5 × 10 (cable bars), 3 pan head M2.5 × 8 (pack's cover), 4 countersunk M2.5 × 8 (lid), 4 pan head wall screws 4 mm thick, with plugs | 45 (est.) |
 | About 95 g of PETG or ASA filament | 105 (est.) |
 | Shielded twisted pair cable with a third wire or shield, 5 to 6 mm thick, a two-core cable of the same thickness, wire, tape, epoxy | 200 (est.) |
+
+> **The battery cell's length:** ask the shop for it or measure it before you buy several: many are 51 to 54 mm and do not fit. Never press, bend or fold a cell to make it fit. If yours is longer, take type 103048 (48 x 30 x 10 mm, about 1500 mAh) or 103040 (40 x 30 x 10 mm, 1200 mAh), also with a protection board. The battery then lasts about a sixth or a third less.
 
 **The DC supply** is a bought, certified 12 or 24 V one with a safe, isolated output (SELV or "Class 2"), or a cabinet's existing 24 V DC supply. The reader takes less than 1 W from it by our estimate.
 
