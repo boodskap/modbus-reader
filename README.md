@@ -8,6 +8,10 @@ A small box that reads up to four numbers from a meter, solar inverter or motor 
 
 The case is 83 × 113 × 24 mm. The words stand upright when it hangs with its two cables downward. The cables are not drawn.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a first prototype. The program compiles and is tested on a computer against a pretend meter, but nothing has been printed, wired or run on real boards or a real meter yet. Have someone qualified check the design and the wiring before you use it.
 
@@ -156,9 +160,7 @@ There is also a [PDF to print](docs/wiring_diagram.pdf). The tables say the same
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#modbus-reader).
 
 This board replaces both hand-wired boards. The radio boards are the same bought ones, and the program does not change. The hand wiring above is the other way to build the reader.
 
