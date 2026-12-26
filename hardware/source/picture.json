@@ -1,0 +1,13 @@
+{"model":"model.json","out":"out",
+ "looks":{"pack":"blue","cover":"blue","cell":"lipo","charger":"board","radio":"xiao_radio","bus_board":"pcb","supply_board":"pcb","bus_bar":"teal","supply_bar":"teal"},
+ "cutaway":{"cut":["lid","pack","case"],"plane":{"axis":"z","at":20.6,"remove":"+"},"turn":{"z":180,"x":90},"view":[0.45,-1,0.35],
+  "scene":[{"name":"wall","box":[250,300,6],"at":[4,100,-3.1],"look":"wall"},
+   {"name":"meter","box":[72,62,44],"at":[-40,205,22],"look":"white","round":3},
+   {"name":"meter_face","box":[40,20,1],"at":[-40,212,44.6],"look":"dark"},
+   {"name":"supply","box":[44,62,44],"at":[32,205,22],"look":"grey","round":3},
+   {"name":"cable_a","cylinder":[3,92],"axis":"y","at":[-17.1,146,8],"look":"dark"},
+   {"name":"cable_b","cylinder":[3,92],"axis":"y","at":[22,146,8],"look":"black"}],
+  "labels":{"radio":["XIAO + LoRa radio","asks, and reports by radio"],"bus_board":["RS485 board","isolated from the meter","r"],"supply_board":["Supply board","makes 5 V"],"bus_bar":["Cable bars","grip both cables"],"cell":["LiPo battery","takes over if the supply fails"],"meter":["Your meter","read only, stays closed"],"supply":["Bought DC supply","12 or 24 V, certified"],"cable_a":["RS485 cable","A, B and common"]}},
+ "exploded":{"rows":["lid","pack",["charger","cell"],"cover",["bus_bar","supply_bar"],["bus_board","supply_board","radio"],"case"],
+  "shift":{"radio":[24,-14,0],"bus_board":[-12,0,0],"supply_board":[4,8,0]},
+  "labels":{"lid":["Lid","printed"],"pack":["Pack shell","printed, snaps out"],"cell":["LiPo battery","103450, 1800 mAh","r"],"charger":["Charger board","TP4056, USB-C"],"cover":["Pack cover","printed, holds the contacts"],"bus_bar":["Two cable bars","printed, grip the cables"],"bus_board":["RS485 board","TD301D485H-A, isolated"],"supply_board":["Supply board","R-78HB5.0-0.5L"],"radio":["XIAO nRF52840 + LoRa","Wio-SX1262, 865 MHz"],"case":["Case","printed, four wall screws"]}}}

@@ -1,0 +1,17 @@
+partdown 3
+part "RS485 board" {
+  bought
+  designation "Perforated board 24 × 38 mm with the TD301D485H-A module, soldered by hand"
+  mass 12 g
+  color "#2f7d4f"
+  // rough: outline of the module from a public footprint library, the other parts simplified
+  sketch plan on xy { outline = rect(24 mm, 38 mm) }
+  board = extrude(plan, 1.6 mm)
+  sketch module_plan on board.top { module = rect(16.5 mm, 19.5 mm, center: [0, -5 mm]) }
+  module = extrude(module_plan, 7.3 mm)
+  sketch terminal_plan on board.top { terminal = rect(10.5 mm, 7.6 mm, center: [0.9 mm, 14.8 mm]) }
+  terminal = extrude(terminal_plan, 8.9 mm)
+  color module.top "#1e2024"
+  color terminal.top "#3fa35b"
+  frame foot = place(board.bottom, at: [0, 0])
+}

@@ -1,0 +1,5 @@
+(version 1)
+# The bus side of the isolated module keeps its distance from everything else, ground areas included
+(rule isolation
+  (condition "A.NetClass == 'Isolated' && B.NetClass != 'Isolated' && B.NetName != ''")
+  (constraint clearance (min 4.0mm)))
