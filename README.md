@@ -93,8 +93,8 @@ The case's settings matter. **In a computer simulation** at 40 °C, a case print
 
 | Load | How many times over |
 |---|---|
-| 60 N (6 kg) pull on the RS485 cable | 4.4 |
-| 60 N pull on the supply cable | 6.2 |
+| 60 N (6 kg) pull on the RS485 cable | 4.6 |
+| 60 N pull on the supply cable | 6.3 |
 | 50 N tug at the cables, away from the wall | 2.1 |
 | 20 N pull on the lid | 10 |
 
